@@ -1,0 +1,35 @@
+;;; 
+Export: Release 21.0.0.0.0 - Production on Mon Sep 15 17:16:49 2025
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle and/or its affiliates.  All rights reserved.
+;;; 
+Connected to: Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+Starting "RESTAURANTDB_ORACLE"."SYS_EXPORT_SCHEMA_01":  restaurantdb_oracle/********@XEPDB1 schemas=RESTAURANTDB_ORACLE directory=DATA_PUMP_DIR dumpfile=restaurantdb_fullbackup.dmp logfile=restaurantdb_fullbackup.log 
+Processing object type SCHEMA_EXPORT/TABLE/TABLE_DATA
+Processing object type SCHEMA_EXPORT/TABLE/INDEX/STATISTICS/INDEX_STATISTICS
+Processing object type SCHEMA_EXPORT/TABLE/STATISTICS/TABLE_STATISTICS
+Processing object type SCHEMA_EXPORT/PRE_SCHEMA/PROCACT_SCHEMA
+Processing object type SCHEMA_EXPORT/TABLE/TABLE
+Processing object type SCHEMA_EXPORT/TABLE/COMMENT
+Processing object type SCHEMA_EXPORT/TABLE/IDENTITY_COLUMN
+Processing object type SCHEMA_EXPORT/TABLE/INDEX/INDEX
+Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/CONSTRAINT
+Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/REF_CONSTRAINT
+. . exported "RESTAURANTDB_ORACLE"."CATEGORIES"              0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."DELIVERIES"              0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."DELIVERY_PERSONS"        0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."DISHES"                  0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."DISHES_INGREDIENTS"      0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."INGREDIENTS"             0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."ORDERS"                  0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."ORDERS_PROMOTIONS"       0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."ORDER_DETAILS"           0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."PAYMENTS"                0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."PROMOTIONS"              0 KB       0 rows
+. . exported "RESTAURANTDB_ORACLE"."TABLES"                  0 KB       0 rows
+Master table "RESTAURANTDB_ORACLE"."SYS_EXPORT_SCHEMA_01" successfully loaded/unloaded
+******************************************************************************
+Dump file set for RESTAURANTDB_ORACLE.SYS_EXPORT_SCHEMA_01 is:
+  /opt/oracle/admin/XE/dpdump/234D00C564120B31E0630F02000AE5F6/restaurantdb_fullbackup.dmp
+Job "RESTAURANTDB_ORACLE"."SYS_EXPORT_SCHEMA_01" successfully completed at Mon Sep 15 17:18:16 2025 elapsed 0 00:00:25
